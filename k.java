@@ -1,5 +1,5 @@
-public class k{
-    public static void main(String[]args){
-        System.out.println("Hello samarth");
+public class k {
+    public static void main(String[] args) {
+        System.out.println("Hello, world ");
     }
 }
